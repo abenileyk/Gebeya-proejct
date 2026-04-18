@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Alpaca Generator</title>
+    <link rel="stylesheet" href="style.css">
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script> -->
+</head>
+
+<body>
+    <div class="whole">
+    <div class="container">
+    <h1>Alpaca Generator </h1>
+  <div id="body-parts">
+        <img id="backgrounds" >
+        <img id="neck" >
+        <img id="leg" >
+        <img id="hair" >
+        <img id="ears" >
+        <img id="eyes" >
+        <img id="mouth" >
+        <img id="accessories" >
+        <img id="nose" src="/alpaca/nose.png"> 
+    </div>
+
+    </div>
+       <div class="wraper">
+       <details>
+            <summary> Neck</summary>
+            <button onclick="changer('neck','bend-backward.png')">bend-backward</button>
+            <button onclick="changer('neck','bend-forward.png')">bend-forward</button>
+            <button onclick="changer('neck','default.png')">default</button>
+            <button onclick="changer('neck','thick.png')">thick</button>
+        </details>
+
+        <details>
+            <summary>Leg</summary>
+            <button onclick="changer('leg','bubble-tea.png')">bubble-tea</button>
+            <button onclick="changer('leg','cookie.png')">cookie</button>
+            <button onclick="changer('leg','default.png')">default</button>
+            <button onclick="changer('leg','game-console.png')">game-console</button>
+            <button onclick="changer('leg','tilt-backward.png')">tilt-backward</button>
+            <button onclick="changer('leg','tilt-forward.png')">tilt-forward</button>
+        </details>
+
+         <details>
+            <summary>Hair</summary>
+            <button onclick="changer('hair','bang.png')">bang</button>
+            <button onclick="changer('hair','curls.png')">curls</button>
+            <button onclick="changer('hair','default.png')">default</button>
+            <button onclick="changer('hair','elegant.png')">elegant</button>
+            <button onclick="changer('hair','fancy.png')">fancy</button>
+            <button onclick="changer('hair','quiff.png')">quiff</button>
+            <button onclick="changer('hair','short.png')">short</button>
+        </details>
+
+        <details>
+            <summary>Ear</summary>
+            <button onclick="changer('ears','default.png')">default</button>
+            <button onclick="changer('ears','tilt-backward.png')">tilt-backward</button>
+            <button onclick="changer('ears','tilt-forward.png')">tilt-forward</button>
+        </details>
+
+        <details>
+            <summary> Eyes</summary>
+            <button onclick="changer('eyes','angry.png')">angry</button>
+            <button onclick="changer('eyes','default.png')">default</button>
+            <button onclick="changer('eyes','naughty.png')">naughty</button>
+            <button onclick="changer('eyes','panda.png')">panda</button>
+            <button onclick="changer('eyes','smart.png')">smart</button>
+            <button onclick="changer('eyes','star.png')">star</button>
+        </details>
+
+        <details>
+            <summary> Mouth</summary>
+            <button onclick="changer('mouth','astonished.png')">astonished</button>
+            <button onclick="changer('mouth','default.png')">default</button>
+            <button onclick="changer('mouth','eating.png')">eating</button>
+            <button onclick="changer('mouth','laugh.png')">laugh</button>
+            <button onclick="changer('mouth','tongue.png')">tongue</button>
+        </details>
+
+        <details>
+            <summary> Accessories</summary>
+            <button onclick="changer('accessories','earings.png')">earings</button>
+            <button onclick="changer('accessories','flower.png')">flower</button>
+            <button onclick="changer('accessories','glasses.png')">glasses</button>
+            <button onclick="changer('accessories','headphone.png')">headphone</button>
+        </details>
+       </div></div>
+        <h2>Actions</h2>
+        <button onclick="Randomize()">Randomize</button>
+        <button onclick="Download()">Download</button>
+
+    
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html
